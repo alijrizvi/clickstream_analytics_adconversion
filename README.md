@@ -1,6 +1,6 @@
 # Driving Omnichannel Conversion Through Clickstream Intelligence
 
-## Link to Project Portfolio Story: *Medium article in Progress*
+## Link to Project Portfolio Story - it was Published in the Reputable **Venture** magazine for Thought Leaders & Tech Enthusiasts and Professionals: *(https://medium.com/venturehq/driving-omnichannel-conversion-through-clickstream-intelligence-3b2e63ded83d)*
 
 ## Executive Summary
 
